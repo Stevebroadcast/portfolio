@@ -135,6 +135,93 @@ export const projects: Project[] = [
     finalResult:
       'NØVAK brings together fashion-focused art direction, a distinctive brand identity, and modern frontend development in a complete e-commerce concept. The project demonstrates the ability to translate a creative brand direction into a polished, responsive, and interactive digital experience.',
   },
+  {
+    id: 'p-002',
+    slug: 'elora',
+    title: 'ELORA',
+    subtitle: 'Fine Jewelry E-commerce',
+    chapter: 'Golden Hour — Chapter 02',
+    description:
+      'A refined jewelry storefront concept where quiet luxury, warm metallic details, and intimate product presentation create an elegant shopping experience.',
+    longDescription: [
+      'Elora is a fictional fine jewelry store created as a frontend and visual design case study. The concept presents timeless jewelry through a restrained editorial interface inspired by premium fashion houses.',
+      'The experience balances a warm, sophisticated brand identity with clear product discovery, finishing options, and an accessible add-to-bag flow.',
+    ],
+    overview: [
+      'Elora is a luxury jewelry storefront concept built around polished editorial photography and understated elegance.',
+      'The interface pairs a warm ivory canvas, deep burgundy accents, and elegant serif typography to communicate a sense of craftsmanship and exclusivity.',
+      'Product pages are designed to make material, size, and finish choices feel simple while preserving the refined visual character of the brand.',
+    ],
+    category: ['E-commerce', 'UI/UX', 'Frontend Development'],
+    technologies: ['React', 'Tailwind CSS', 'Framer Motion', 'JavaScript', 'Responsive UI'],
+    stack: ['React', 'Tailwind CSS', 'Framer Motion'],
+    technologyDetails: [
+      { name: 'React', description: 'Reusable components for the storefront and product-detail experience.' },
+      { name: 'Tailwind CSS', description: 'A consistent responsive layout and a refined visual system.' },
+      { name: 'Framer Motion', description: 'Subtle transitions that support the editorial shopping experience.' },
+      { name: 'JavaScript', description: 'Product options, quantity controls, and interactive shopping behavior.' },
+      { name: 'Responsive UI', description: 'Consistent presentation across desktop, tablet, and mobile screens.' },
+    ],
+    thumbnail: {
+      src: '/projects/elora-cover.png',
+      alt: 'Elora jewelry concept homepage with a pearl-and-gold campaign, model portraits, and Aurelia chain necklace feature.',
+    },
+    gallery: [
+      {
+        src: '/projects/elora-cover.png',
+        alt: 'Elora homepage concept featuring the Golden Hour collection and luxury jewelry campaign imagery.',
+      },
+      {
+        src: '/projects/elora-detail.png',
+        alt: 'Elora Aurelia Chain Necklace product detail page with finish and length selection.',
+      },
+    ],
+    year: 2026,
+    liveUrl: null,
+    githubUrl: null,
+    featured: true,
+    isConcept: true,
+    objectives: [
+      'Create a quiet-luxury visual identity: Express elegance through warm neutrals, burgundy details, and editorial typography.',
+      'Present jewelry with confidence: Use close, restrained product imagery to communicate scale and finish.',
+      'Simplify product decisions: Provide clear controls for length, metal finish, quantity, and shopping actions.',
+      'Build a cohesive storefront: Carry the campaign design language consistently into collection and product pages.',
+      'Deliver a premium responsive experience: Preserve visual quality and usability across screen sizes.',
+    ],
+    designApproach: [
+      'The concept uses an ivory and warm-gold palette, deep plum accents, high-contrast serif headlines, and compact navigation to evoke a modern jewelry house.',
+      'Large editorial imagery establishes the brand while the shopping interface stays quiet, clear, and closely structured.',
+      'Product options use strong borders and a controlled selection state so the customer can understand available choices at a glance.',
+      'Details, policies, and purchase actions are separated into clear sections, reducing friction without removing the sense of refinement.',
+    ],
+    features: [
+      'Editorial Homepage: Warm campaign imagery, collection messaging, and featured product content.',
+      'Luxury Navigation: A restrained header for collections, arrivals, brand story, and contact.',
+      'Product Detail Layout: Large product imagery paired with clear name, price, and purchase information.',
+      'Length Selection: Product control for multiple chain lengths.',
+      'Finish Selection: Yellow gold and rose gold finish options.',
+      'Quantity and Bag Interface: Quantity controls and a clear add-to-bag action.',
+      'Shopping Reassurance: Shipping, return, and craftsmanship policy information.',
+      'Concept Policy Sections: Clear demonstration-only content for delivery and returns.',
+      'Responsive Commerce UI: Carefully adapted layouts for desktop and mobile.',
+      'Editorial Gallery: Consistent imagery for campaign and product presentation.',
+    ],
+    disclaimer: 'Elora is a fictional jewelry store concept. Product names, prices, policies, and shopping information are demonstration content.',
+    challenges: [
+      'Balancing exclusivity with clarity: The design needed to feel premium while product options remained easy to understand.',
+      'Communicating fine details: Small jewelry details require an interface that supports close, detailed imagery.',
+      'Creating an elegant product decision flow: Length and finish options had to feel considered rather than overly technical.',
+      'Preserving visual character on smaller screens: The editorial layout needed to adapt without losing hierarchy or readability.',
+    ],
+    solutions: [
+      'Used a restrained palette, distinctive typography, spacious layouts, and compact burgundy accents to establish the brand identity.',
+      'Designed a gallery-led product section with clear thumbnails and a large primary product view.',
+      'Added visible, consistent selection states and a simple quantity and add-to-bag control.',
+      'Used responsive content stacks and scalable typography to retain a premium hierarchy across breakpoints.',
+    ],
+    finalResult:
+      'Elora demonstrates how quiet luxury can translate into a functional digital storefront. The concept combines editorial art direction, jewelry-focused product presentation, and clear e-commerce interactions in a cohesive responsive experience.',
+  },
 ]
 
 export function getProjectBySlug(slug: string) {
